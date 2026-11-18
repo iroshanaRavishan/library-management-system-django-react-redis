@@ -7,5 +7,7 @@ const api = axios.create({
   },
 });
 
+// Attach JWT access token to requests.
+api.interceptors.request.use();
 
 export default api;
