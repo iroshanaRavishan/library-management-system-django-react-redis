@@ -6,3 +6,6 @@ export const registerUser = async (userData) => {
 
   return response.data;
 };
+
+// Login using email and password.
+export const loginUser = async () => {};
