@@ -13,3 +13,6 @@ export const loginUser = async (credentials) => {
 
   return response.data;
 };
+
+// Get the currently authenticated user's profile.
+export const getCurrentUser = async () => {};
