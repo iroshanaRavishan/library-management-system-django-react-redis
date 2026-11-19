@@ -15,4 +15,7 @@ export const loginUser = async (credentials) => {
 };
 
 // Get the currently authenticated user's profile.
-export const getCurrentUser = async () => {};
+export const getCurrentUser = async () => {
+  const response = await api.get('/users/me/');
+
+};
