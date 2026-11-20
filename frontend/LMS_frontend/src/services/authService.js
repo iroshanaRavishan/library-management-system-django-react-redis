@@ -24,4 +24,6 @@ export const getCurrentUser = async () => {
 // Refresh the JWT access token.
 export const refreshAccessToken = async (refreshToken) => {
   const response = await api.post('/api/token/refresh/', {});
+
+  return response.data;
 };
