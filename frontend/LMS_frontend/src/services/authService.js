@@ -20,3 +20,6 @@ export const getCurrentUser = async () => {
 
   return response.data;
 };
+
+// Refresh the JWT access token.
+export const refreshAccessToken = async () => {};
