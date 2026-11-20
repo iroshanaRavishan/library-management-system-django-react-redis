@@ -22,4 +22,4 @@ export const getCurrentUser = async () => {
 };
 
 // Refresh the JWT access token.
-export const refreshAccessToken = async () => {};
+export const refreshAccessToken = async (refreshToken) => {};
