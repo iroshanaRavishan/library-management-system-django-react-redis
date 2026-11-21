@@ -9,6 +9,9 @@ export const AuthProvider = ({ children }) => {
   // Check whether a user is already authenticated.
   useEffect(() => {
     const initializeAuth = async () => {
+      const accessToken = localStorage.getItem('access');
+      const refreshToken = localStorage.getItem('refresh');
+
     };
 
 
