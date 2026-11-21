@@ -14,6 +14,7 @@ export const AuthProvider = ({ children }) => {
 
       if (!accessToken && !refreshToken) {
         setLoading(false);
+        return;
       }
 
     };
