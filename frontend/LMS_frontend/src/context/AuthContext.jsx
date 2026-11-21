@@ -7,7 +7,9 @@ export const AuthProvider = ({ children }) => {
   const [loading, setLoading] = useState(true);
 
   // Check whether a user is already authenticated.
-  useEffect(() => {};
+  useEffect(() => {
+    const initializeAuth = async () => {
+    };
 
 
 };
