@@ -17,6 +17,11 @@ export const AuthProvider = ({ children }) => {
         return;
       }
 
+      try {
+        const userData = await getCurrentUser();
+      } catch (error) {
+        localStorage.removeItem('refresh');
+      } 
     };
 
 
