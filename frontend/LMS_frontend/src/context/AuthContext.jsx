@@ -1,5 +1,7 @@
 import { createContext, useState, useEffect } from 'react';
 
+import { getCurrentUser } from '../services/authService';
+
 const AuthContext = createContext(null);
 
 export const AuthProvider = ({ children }) => {
