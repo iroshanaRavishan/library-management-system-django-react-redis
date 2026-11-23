@@ -51,4 +51,5 @@ export const AuthProvider = ({ children }) => {
     return await registerUser(userData);
   };
 
+  return context;
 };
