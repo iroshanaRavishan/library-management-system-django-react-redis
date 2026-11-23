@@ -1,6 +1,6 @@
 import { createContext, useState, useEffect } from 'react';
 
-import { getCurrentUser } from '../services/authService';
+import { loginUser, getCurrentUser } from '../services/authService';
 
 const AuthContext = createContext(null);
 
