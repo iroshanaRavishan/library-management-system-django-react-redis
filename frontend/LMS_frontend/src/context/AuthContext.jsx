@@ -45,3 +45,9 @@ export const AuthProvider = ({ children }) => {
 
     return response.user;
   };
+
+  // Register.
+  const register = async () => {
+  };
+
+};
