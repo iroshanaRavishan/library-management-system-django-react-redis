@@ -33,4 +33,6 @@ export const AuthProvider = ({ children }) => {
 
     initializeAuth();
   }, []);
-};
+
+  // Login.
+  const login = async () => { };
