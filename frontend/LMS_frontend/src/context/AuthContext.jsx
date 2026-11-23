@@ -39,6 +39,7 @@ export const AuthProvider = ({ children }) => {
     const response = await loginUser(credentials);
 
     localStorage.setItem('access', response.access);
+    localStorage.setItem('refresh', response.refresh);
 
     setUser(response.user);
 
