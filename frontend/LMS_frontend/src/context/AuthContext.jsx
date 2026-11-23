@@ -48,6 +48,7 @@ export const AuthProvider = ({ children }) => {
 
   // Register.
   const register = async (userData) => {
+    return await registerUser(userData);
   };
 
 };
