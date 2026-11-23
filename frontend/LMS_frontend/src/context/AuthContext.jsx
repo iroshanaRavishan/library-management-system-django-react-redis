@@ -38,5 +38,7 @@ export const AuthProvider = ({ children }) => {
   const login = async (credentials) => {
     const response = await loginUser(credentials);
 
+    localStorage.setItem('access', response.access);
+
 
   };
