@@ -35,4 +35,4 @@ export const AuthProvider = ({ children }) => {
   }, []);
 
   // Login.
-  const login = async () => { };
+  const login = async (credentials) => { };
