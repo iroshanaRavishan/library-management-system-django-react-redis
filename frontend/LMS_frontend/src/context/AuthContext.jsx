@@ -41,4 +41,5 @@ export const AuthProvider = ({ children }) => {
     localStorage.setItem('access', response.access);
 
 
+    return response.user;
   };
