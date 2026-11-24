@@ -51,5 +51,8 @@ export const AuthProvider = ({ children }) => {
     return await registerUser(userData);
   };
 
+  // Logout.
+  const logout = () => { };
+
   return context;
 };
