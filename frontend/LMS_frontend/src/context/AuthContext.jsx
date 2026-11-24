@@ -59,5 +59,11 @@ export const AuthProvider = ({ children }) => {
     setUser(null);
   };
 
+  const value = {
+    user
+  };
+
+
+
   return context;
 };
