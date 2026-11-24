@@ -60,7 +60,8 @@ export const AuthProvider = ({ children }) => {
   };
 
   const value = {
-    user
+    user,
+    loading
   };
 
 
