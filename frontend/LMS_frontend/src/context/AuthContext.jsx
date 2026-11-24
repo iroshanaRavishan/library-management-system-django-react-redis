@@ -54,6 +54,7 @@ export const AuthProvider = ({ children }) => {
   // Logout.
   const logout = () => {
     localStorage.removeItem('access');
+    localStorage.removeItem('refresh');
 
   };
 
