@@ -52,7 +52,10 @@ export const AuthProvider = ({ children }) => {
   };
 
   // Logout.
-  const logout = () => { };
+  const logout = () => {
+    localStorage.removeItem('access');
+
+  };
 
   return context;
 };
