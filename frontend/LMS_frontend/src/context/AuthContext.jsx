@@ -68,6 +68,10 @@ export const AuthProvider = ({ children }) => {
     logout,
   };
 
+  return (
+      {children}
+  );
+};
 
 
   return context;
