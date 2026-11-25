@@ -64,6 +64,7 @@ export const AuthProvider = ({ children }) => {
     loading,
     isAuthenticated: Boolean(user),
     login,
+    register,
   };
 
 
