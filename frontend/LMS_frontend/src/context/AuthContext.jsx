@@ -77,6 +77,7 @@ export const AuthProvider = ({ children }) => {
 
 // Custom hook to access authentication context.
 export const useAuth = () => {
+  const context = useContext(AuthContext);
 
   return context;
 };
