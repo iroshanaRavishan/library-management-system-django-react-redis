@@ -5,7 +5,11 @@ import {
   useEffect,
 } from 'react';
 
-import { loginUser, getCurrentUser } from '../services/authService';
+import {
+  loginUser,
+  registerUser,
+  getCurrentUser,
+} from '../services/authService';
 
 const AuthContext = createContext(null);
 
