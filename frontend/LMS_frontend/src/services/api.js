@@ -26,6 +26,11 @@ api.interceptors.response.use(
   (response) => response,
   async (error) => {
     const originalRequest = error.config;
+
+    if (error.response?.status) {
+      const refreshToken = localStorage.getItem('refresh');
+    }
+
     return Promise.reject(error);
   }
 );
