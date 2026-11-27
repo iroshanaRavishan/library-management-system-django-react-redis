@@ -37,6 +37,8 @@ api.interceptors.response.use(
 
       if (!refreshToken) {
         localStorage.removeItem('access');
+        localStorage.removeItem('refresh');
+
       }
 
     }
