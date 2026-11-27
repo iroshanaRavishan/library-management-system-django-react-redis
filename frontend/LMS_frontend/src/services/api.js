@@ -32,6 +32,11 @@ api.interceptors.response.use(
       !originalRequest.url?.includes('/api/token/refresh/')
     ) {
       const refreshToken = localStorage.getItem('refresh');
+
+      if (!refreshToken) {
+        localStorage.removeItem('access');
+      }
+
     }
 
     return Promise.reject(error);
