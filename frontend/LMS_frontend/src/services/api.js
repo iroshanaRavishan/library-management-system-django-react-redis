@@ -42,6 +42,8 @@ api.interceptors.response.use(
         return Promise.reject(error);
       }
 
+      originalRequest._retry = true;
+
     }
 
     return Promise.reject(error);
