@@ -24,10 +24,12 @@ api.interceptors.request.use(
 // Handle expired access tokens.
 api.interceptors.response.use(
   (response) => response,
+
   async (error) => {
     const originalRequest = error.config;
 
-    if (error.response?.status === 401 &&
+    if (
+      error.response?.status === 401 &&
       !originalRequest._retry &&
       !originalRequest.url?.includes('/api/token/refresh/')
     ) {
