@@ -44,6 +44,11 @@ api.interceptors.response.use(
 
       originalRequest._retry = true;
 
+      try {
+        const response = await axios.post();
+      } catch (refreshError) {
+        localStorage.removeItem('access');
+      }
     }
 
     return Promise.reject(error);
