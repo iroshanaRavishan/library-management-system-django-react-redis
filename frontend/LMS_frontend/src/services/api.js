@@ -39,6 +39,7 @@ api.interceptors.response.use(
         localStorage.removeItem('access');
         localStorage.removeItem('refresh');
 
+        return Promise.reject(error);
       }
 
     }
