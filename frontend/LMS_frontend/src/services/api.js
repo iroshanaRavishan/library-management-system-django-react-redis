@@ -23,7 +23,9 @@ api.interceptors.request.use(
 
 // Handle expired access tokens.
 api.interceptors.response.use(
-  (response) => response, async (error) => {}
+  (response) => response, async (error) => {
+    return Promise.reject(error);
+  }
 );
 
 export default api;
