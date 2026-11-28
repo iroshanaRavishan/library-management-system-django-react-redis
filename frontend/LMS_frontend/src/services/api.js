@@ -48,6 +48,8 @@ api.interceptors.response.use(
         const response = await axios.post();
       } catch (refreshError) {
         localStorage.removeItem('access');
+        localStorage.removeItem('refresh');
+
       }
     }
 
