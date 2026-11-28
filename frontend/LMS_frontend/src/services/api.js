@@ -51,7 +51,9 @@ api.interceptors.response.use(
             refresh: refreshToken,
           }
         );
-        
+
+        const newAccessToken = response.data.access;
+
       } catch (refreshError) {
         localStorage.removeItem('access');
         localStorage.removeItem('refresh');
