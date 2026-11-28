@@ -45,7 +45,10 @@ api.interceptors.response.use(
       originalRequest._retry = true;
 
       try {
-        const response = await axios.post();
+        const response = await axios.post(
+          `${import.meta.env.VITE_API_BASE_URL}/api/token/refresh/`,
+        );
+        
       } catch (refreshError) {
         localStorage.removeItem('access');
         localStorage.removeItem('refresh');
