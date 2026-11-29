@@ -2,6 +2,8 @@ import { Routes, Route, Navigate } from 'react-router-dom';
 
 import Dashboard from './pages/dashboard/Dashboard';
 
+import PublicRoute from './components/common/PublicRoute';
+
 function App() {
   return (
     <Routes>
