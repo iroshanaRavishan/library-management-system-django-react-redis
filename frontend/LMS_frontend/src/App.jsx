@@ -17,6 +17,11 @@ function App() {
         <Route path="/register" element={<Register />} />
       </Route>
 
+      {/* Protected routes */}
+      <Route element={<ProtectedRoute />}>
+
+      </Route>
+
       {/* Default route */}
       <Route
         path="/"
