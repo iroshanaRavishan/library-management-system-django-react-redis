@@ -9,6 +9,12 @@ import PublicRoute from './components/common/PublicRoute';
 function App() {
   return (
     <Routes>
+
+      {/* Public routes */}
+      <Route element={<PublicRoute />}>
+      
+      </Route>
+
       {/* Default route */}
       <Route
         path="/"
