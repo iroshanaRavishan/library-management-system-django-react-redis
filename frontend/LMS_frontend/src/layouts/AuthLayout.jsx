@@ -1,4 +1,5 @@
 
+import './AuthLayout.css';
 
 const AuthLayout = () => {
   return (
