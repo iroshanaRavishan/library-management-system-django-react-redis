@@ -19,7 +19,10 @@ function App() {
 
       {/* Protected routes */}
       <Route element={<ProtectedRoute />}>
-
+        <Route
+          path="/dashboard"
+          element={<Dashboard />}
+        />
       </Route>
 
       {/* Default route */}
