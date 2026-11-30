@@ -3,7 +3,9 @@ import './AuthLayout.css';
 
 const AuthLayout = () => {
   return (
-    <div> Auth Layout</div>
+    <div className="auth-container">
+
+    </div>
   );
 };
 
