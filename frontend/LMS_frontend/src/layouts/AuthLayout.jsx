@@ -24,7 +24,12 @@ const AuthLayout = ({ children, title, subtitle }) => {
       </div>
 
       <div className="auth-form-panel">
-
+        <div className="auth-form-wrapper">
+          <div className="auth-heading">
+            <h2>{title}</h2>
+            <p>{subtitle}</p>
+          </div>
+        </div>
       </div>
     </div>
   );
