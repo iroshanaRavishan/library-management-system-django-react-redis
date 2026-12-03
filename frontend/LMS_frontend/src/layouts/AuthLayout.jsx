@@ -7,6 +7,9 @@ const AuthLayout = () => {
       <div className="auth-brand-panel">
         
 
+        <div className="auth-brand-footer">
+          Library Management System
+        </div>
       </div>
 
 
