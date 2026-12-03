@@ -1,7 +1,7 @@
 
 import './AuthLayout.css';
 
-const AuthLayout = () => {
+const AuthLayout = ({ children, title, subtitle }) => {
   return (
     <div className="auth-container">
       <div className="auth-brand-panel">
