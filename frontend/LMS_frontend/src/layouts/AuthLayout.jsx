@@ -10,6 +10,12 @@ const AuthLayout = () => {
             <span>LM</span>
           </div>
 
+          <h1>Library Management System</h1>
+
+          <p>
+            Manage your library, discover books,
+            and keep everything organized in one place.
+          </p>
         </div>
 
         <div className="auth-brand-footer">
