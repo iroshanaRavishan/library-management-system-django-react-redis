@@ -23,7 +23,9 @@ const AuthLayout = () => {
         </div>
       </div>
 
+      <div className="auth-form-panel">
 
+      </div>
     </div>
   );
 };
