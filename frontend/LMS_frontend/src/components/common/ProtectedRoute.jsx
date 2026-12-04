@@ -7,7 +7,7 @@ const ProtectedRoute = () => {
 
   if (loading) {
     return (
-      <div>
+      <div className="d-flex justify-content-center align-items-center min-vh-100">
         Loading...
       </div>
     );
