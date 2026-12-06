@@ -13,6 +13,10 @@ const PublicRoute = () => {
     );
   }
 
+  if (isAuthenticated) {
+    return <Navigate to="/dashboard" />;
+  }
+
   return <Outlet />;
 };
 
