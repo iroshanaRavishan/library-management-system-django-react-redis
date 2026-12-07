@@ -1,7 +1,7 @@
 const Dashboard = () => {
 
   return (
-    <div>Dashboard</div>
+    <div className="container py-5">Dashboard</div>
   );
 };
 
