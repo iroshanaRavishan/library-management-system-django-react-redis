@@ -1,4 +1,8 @@
+
+import { useAuth } from '../../context/AuthContext';
+
 const Dashboard = () => {
+  const { user, logout } = useAuth();
 
   return (
     <div className="container py-5">
