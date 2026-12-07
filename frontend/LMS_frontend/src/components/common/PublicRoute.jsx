@@ -8,7 +8,9 @@ const PublicRoute = () => {
   if (loading) {
     return (
       <div className="d-flex justify-content-center align-items-center min-vh-100">
-        Loading...
+        <div className="spinner-border text-primary" role="status">
+          Loading...
+        </div>
       </div>
     );
   }
