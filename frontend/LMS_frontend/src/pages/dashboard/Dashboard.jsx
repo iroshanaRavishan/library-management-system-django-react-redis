@@ -11,6 +11,10 @@ const Dashboard = () => {
       <p>
         You have successfully logged in.
       </p>
+
+      <p>
+        Account Role: <strong>{user?.role}</strong>
+      </p>
     </div>
   );
 };
