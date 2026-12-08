@@ -15,6 +15,12 @@ const Dashboard = () => {
           </p>
         </div>
 
+        <button
+          className="btn btn-outline-danger"
+          onClick={logout}
+        >
+          Logout
+        </button>
       </div>
 
       <hr />
