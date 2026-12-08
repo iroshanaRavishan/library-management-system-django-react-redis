@@ -7,8 +7,16 @@ const Dashboard = () => {
   return (
     <div className="container py-5">
       <div className="d-flex justify-content-between align-items-center">
-        <h2>Library Management System</h2>
+        <div>
+          <h2>Library Management System</h2>
+
+          <p className="text-secondary">
+            Welcome, {user?.full_name}
+          </p>
+        </div>
+
       </div>
+
       <hr />
 
       <h4>Dashboard</h4>
