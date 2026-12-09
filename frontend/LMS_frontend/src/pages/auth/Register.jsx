@@ -11,6 +11,10 @@ const Register = () => {
   const [formData, setFormData] = useState({
     username: '',
     full_name: '',
+    email: '',
+    phone_number: '',
+    password: '',
+    confirm_password: '',
   });
 
   return (
