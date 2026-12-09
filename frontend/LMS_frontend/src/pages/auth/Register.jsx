@@ -4,6 +4,7 @@ import { useAuth } from '../../context/AuthContext';
 import AuthLayout from '../../layouts/AuthLayout';
 
 const Register = () => {
+  const navigate = useNavigate();
 
   const { register } = useAuth();
 
