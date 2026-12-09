@@ -20,6 +20,10 @@ const Register = () => {
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
 
+  const handleChange = (event) => {
+    const { name, value } = event.target;
+  };
+
 
   return (
     <div>Register</div>
