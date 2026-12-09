@@ -17,6 +17,10 @@ const Register = () => {
     confirm_password: '',
   });
 
+  const [error, setError] = useState('');
+  const [loading, setLoading] = useState(false);
+
+
   return (
     <div>Register</div>
   );
