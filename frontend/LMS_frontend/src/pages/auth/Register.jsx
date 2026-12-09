@@ -28,6 +28,7 @@ const Register = () => {
       [name]: value,
     }));
 
+    setError('');
   };
 
 
