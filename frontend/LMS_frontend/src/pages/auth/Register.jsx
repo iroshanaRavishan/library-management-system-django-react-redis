@@ -8,7 +8,10 @@ const Register = () => {
 
   const { register } = useAuth();
 
-  const [formData, setFormData] = useState({});
+  const [formData, setFormData] = useState({
+    username: '',
+    full_name: '',
+  });
 
   return (
     <div>Register</div>
