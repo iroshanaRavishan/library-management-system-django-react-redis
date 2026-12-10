@@ -47,6 +47,10 @@ const Register = () => {
 
     try {
       setLoading(true);
+
+      await register(registrationData);
+
+
     } catch (err) {
       const responseData = err.response?.data;
 
