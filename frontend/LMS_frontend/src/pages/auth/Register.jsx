@@ -49,6 +49,9 @@ const Register = () => {
       setLoading(true);
     } catch (err) {
       const responseData = err.response?.data;
+
+    } finally {
+      setLoading(false);
     }
   };
 
