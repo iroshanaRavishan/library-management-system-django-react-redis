@@ -45,6 +45,11 @@ const Register = () => {
 
     const { confirm_password, ...registrationData } = formData;
 
+    try {
+      setLoading(true);
+    } catch (err) {
+      const responseData = err.response?.data;
+    }
   };
 
   return (
