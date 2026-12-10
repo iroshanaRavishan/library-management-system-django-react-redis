@@ -33,7 +33,11 @@ const Register = () => {
 
   const handleSubmit = async (event) => {
     event.preventDefault();
+
     setError('');
+
+    const { confirm_password, ...registrationData } = formData;
+
   };
 
   return (
