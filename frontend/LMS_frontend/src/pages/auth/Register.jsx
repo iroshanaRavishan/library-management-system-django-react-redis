@@ -50,6 +50,11 @@ const Register = () => {
 
       await register(registrationData);
 
+      navigate('/login', {
+        state: {
+          message: 'Registration successful! Please sign in.',
+        },
+      });
 
     } catch (err) {
       const responseData = err.response?.data;
