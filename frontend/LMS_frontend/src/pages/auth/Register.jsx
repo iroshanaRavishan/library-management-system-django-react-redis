@@ -51,6 +51,7 @@ const Register = () => {
       await register(registrationData);
 
       navigate('/login', {
+        replace: true,
         state: {
           message: 'Registration successful! Please sign in.',
         },
