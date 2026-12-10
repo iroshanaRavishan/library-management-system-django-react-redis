@@ -40,6 +40,7 @@ const Register = () => {
       formData.password !== formData.confirm_password
     ) {
       setError('Passwords do not match.');
+      return;
     }
 
     const { confirm_password, ...registrationData } = formData;
