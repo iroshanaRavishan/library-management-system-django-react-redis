@@ -33,6 +33,7 @@ const Register = () => {
 
   const handleSubmit = async (event) => {
     event.preventDefault();
+    setError('');
   };
 
   return (
