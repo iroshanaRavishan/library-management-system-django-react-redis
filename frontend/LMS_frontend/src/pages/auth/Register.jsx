@@ -85,7 +85,7 @@ const Register = () => {
         </div>
       )}
 
-      <form className="auth-form">
+      <form className="auth-form" onSubmit={handleSubmit}>
       </form>
 
     </AuthLayout>
