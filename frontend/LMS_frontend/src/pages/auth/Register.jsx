@@ -61,6 +61,9 @@ const Register = () => {
       const responseData = err.response?.data;
 
       let errorMessage = 'Registration failed. Please try again.';
+
+      setError(errorMessage);
+
     } finally {
       setLoading(false);
     }
