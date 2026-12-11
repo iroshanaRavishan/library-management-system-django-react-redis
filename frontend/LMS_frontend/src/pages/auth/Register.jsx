@@ -75,7 +75,10 @@ const Register = () => {
   };
 
   return (
-    <div>Register</div>
+    <AuthLayout
+      title="Create Account"
+    >
+    </AuthLayout>
   );
 };
 
