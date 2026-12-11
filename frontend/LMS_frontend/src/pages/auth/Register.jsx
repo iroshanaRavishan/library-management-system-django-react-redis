@@ -85,6 +85,8 @@ const Register = () => {
         </div>
       )}
 
+      <form className="auth-form">
+      </form>
 
     </AuthLayout>
   );
