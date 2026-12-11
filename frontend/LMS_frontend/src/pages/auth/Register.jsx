@@ -77,6 +77,7 @@ const Register = () => {
   return (
     <AuthLayout
       title="Create Account"
+      subtitle="Register to become a member of our library."
     >
     </AuthLayout>
   );
