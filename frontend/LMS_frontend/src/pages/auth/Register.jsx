@@ -64,6 +64,7 @@ const Register = () => {
 
       if (responseData) {
         const messages = Object.values(responseData).flat();
+        errorMessage = messages.join(' ');
       }
 
       setError(errorMessage);
