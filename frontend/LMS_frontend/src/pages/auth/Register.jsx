@@ -79,6 +79,11 @@ const Register = () => {
       title="Create Account"
       subtitle="Register to become a member of our library."
     >
+      {error && (
+        <div className="auth-error"></div>
+      )}
+
+
     </AuthLayout>
   );
 };
