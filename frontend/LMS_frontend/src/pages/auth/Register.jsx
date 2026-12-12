@@ -88,6 +88,9 @@ const Register = () => {
       <form className="auth-form" onSubmit={handleSubmit}>
       </form>
 
+      <div className="auth-footer">
+      </div>
+
     </AuthLayout>
   );
 };
