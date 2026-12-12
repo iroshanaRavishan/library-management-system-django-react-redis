@@ -90,6 +90,12 @@ const Register = () => {
           <label htmlFor="full_name" className="form-label">
             Full Name
           </label>
+
+          <input
+            id="full_name"
+            name="full_name"
+            value={formData.full_name}
+          />
         </div>
       </form>
 
