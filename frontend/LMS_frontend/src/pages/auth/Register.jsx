@@ -86,6 +86,11 @@ const Register = () => {
       )}
 
       <form className="auth-form" onSubmit={handleSubmit}>
+        <div className="mb-3">
+          <label htmlFor="full_name" className="form-label">
+            Full Name
+          </label>
+        </div>
       </form>
 
       <div className="auth-footer">
