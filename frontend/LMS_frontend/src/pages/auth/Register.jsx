@@ -95,7 +95,10 @@ const Register = () => {
             id="full_name"
             name="full_name"
             className="form-control"
+            placeholder="Enter your full name"
             value={formData.full_name}
+            onChange={handleChange}
+            autoComplete="name"
             required
           />
         </div>
