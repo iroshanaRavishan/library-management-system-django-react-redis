@@ -89,6 +89,10 @@ const Register = () => {
       </form>
 
       <div className="auth-footer">
+        Already have an account?{' '}
+        <Link to="/login">
+          Sign In
+        </Link>
       </div>
 
     </AuthLayout>
