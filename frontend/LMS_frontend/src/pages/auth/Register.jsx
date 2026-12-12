@@ -94,7 +94,9 @@ const Register = () => {
           <input
             id="full_name"
             name="full_name"
+            className="form-control"
             value={formData.full_name}
+            required
           />
         </div>
       </form>
