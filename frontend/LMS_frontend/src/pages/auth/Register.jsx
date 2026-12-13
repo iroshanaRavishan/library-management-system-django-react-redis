@@ -113,8 +113,10 @@ const Register = () => {
           <input
             type="text"
             id="username"
+            name="username"
             className="form-control"
             placeholder="Choose a username"
+            value={formData.username}
             onChange={handleChange}
             required
           />
