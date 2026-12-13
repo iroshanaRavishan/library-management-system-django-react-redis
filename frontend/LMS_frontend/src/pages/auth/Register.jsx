@@ -114,6 +114,9 @@ const Register = () => {
             type="text"
             id="username"
             className="form-control"
+            placeholder="Choose a username"
+            onChange={handleChange}
+            required
           />
         </div>
 
