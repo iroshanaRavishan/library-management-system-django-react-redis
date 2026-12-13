@@ -118,6 +118,7 @@ const Register = () => {
             placeholder="Choose a username"
             value={formData.username}
             onChange={handleChange}
+            autoComplete="username"
             required
           />
         </div>
