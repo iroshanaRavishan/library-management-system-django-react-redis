@@ -109,6 +109,12 @@ const Register = () => {
           <label htmlFor="username" className="form-label">
             Username
           </label>
+
+          <input
+            type="text"
+            id="username"
+            className="form-control"
+          />
         </div>
 
       </form>
