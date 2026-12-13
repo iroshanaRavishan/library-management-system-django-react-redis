@@ -104,6 +104,13 @@ const Register = () => {
             required
           />
         </div>
+
+        <div className="mb-3">
+          <label htmlFor="username" className="form-label">
+            Username
+          </label>
+        </div>
+
       </form>
 
       <div className="auth-footer">
