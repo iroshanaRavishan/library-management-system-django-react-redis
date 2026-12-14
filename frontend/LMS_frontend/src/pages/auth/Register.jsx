@@ -124,6 +124,10 @@ const Register = () => {
         </div>
 
         <div className="mb-3">
+          <label htmlFor="email" className="form-label">
+            Email Address
+          </label>
+
           <input
             type="email"
             className="form-control"
