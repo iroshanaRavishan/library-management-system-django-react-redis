@@ -126,7 +126,9 @@ const Register = () => {
         <div className="mb-3">
           <input
             type="email"
+            className="form-control"
             placeholder="Enter your email"
+            required
           />
         </div>
 
