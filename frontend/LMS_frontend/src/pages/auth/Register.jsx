@@ -123,6 +123,13 @@ const Register = () => {
           />
         </div>
 
+        <div className="mb-3">
+          <input
+            type="email"
+            placeholder="Enter your email"
+          />
+        </div>
+
       </form>
 
       <div className="auth-footer">
