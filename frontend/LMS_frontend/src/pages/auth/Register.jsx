@@ -133,6 +133,7 @@ const Register = () => {
             id="email"
             className="form-control"
             placeholder="Enter your email"
+            onChange={handleChange}
             autoComplete="email"
             required
           />
