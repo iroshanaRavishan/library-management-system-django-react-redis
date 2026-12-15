@@ -146,6 +146,8 @@ const Register = () => {
 
           <input
             type="tel"
+            className="form-control"
+            value={formData.phone_number}
             onChange={handleChange}
             autoComplete="tel"
           />
