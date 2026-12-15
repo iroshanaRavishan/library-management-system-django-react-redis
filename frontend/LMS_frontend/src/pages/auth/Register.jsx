@@ -157,7 +157,10 @@ const Register = () => {
         </div>
 
    
-        <button type="submit" >
+        <button
+          type="submit"
+          disabled={loading}
+        >
           {loading ? 'Creating Account...' : 'Create Account'}
         </button>
 
