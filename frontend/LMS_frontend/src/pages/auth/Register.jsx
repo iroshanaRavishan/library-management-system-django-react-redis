@@ -156,6 +156,11 @@ const Register = () => {
           />
         </div>
 
+   
+        <button type="submit" >
+          Create Account
+        </button>
+
       </form>
 
       <div className="auth-footer">
