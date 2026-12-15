@@ -161,6 +161,7 @@ const Register = () => {
    
         <button
           type="submit"
+          className="auth-submit-button"
           disabled={loading}
         >
           {loading ? 'Creating Account...' : 'Create Account'}
