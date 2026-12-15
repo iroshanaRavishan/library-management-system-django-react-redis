@@ -158,7 +158,7 @@ const Register = () => {
 
    
         <button type="submit" >
-          Create Account
+          {loading ? 'Creating Account...' : 'Create Account'}
         </button>
 
       </form>
