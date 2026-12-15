@@ -131,6 +131,7 @@ const Register = () => {
           <input
             type="email"
             id="email"
+            name="email"
             className="form-control"
             placeholder="Enter your email"
             value={formData.email}
