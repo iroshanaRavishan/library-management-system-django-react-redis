@@ -140,6 +140,10 @@ const Register = () => {
         </div>
 
         <div className="mb-3">
+          <label htmlFor="phone_number" className="form-label">
+            Phone Number
+          </label>
+
           <input
             type="tel"
             autoComplete="tel"
