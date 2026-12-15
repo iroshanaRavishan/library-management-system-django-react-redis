@@ -146,6 +146,7 @@ const Register = () => {
 
           <input
             type="tel"
+            id="phone_number"
             name="phone_number"
             className="form-control"
             placeholder="Enter your phone number"
