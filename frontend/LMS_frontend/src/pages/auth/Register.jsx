@@ -139,6 +139,13 @@ const Register = () => {
           />
         </div>
 
+        <div className="mb-3">
+          <input
+            type="tel"
+            autoComplete="tel"
+          />
+        </div>
+
       </form>
 
       <div className="auth-footer">
