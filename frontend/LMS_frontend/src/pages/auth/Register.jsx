@@ -146,6 +146,7 @@ const Register = () => {
 
           <input
             type="tel"
+            onChange={handleChange}
             autoComplete="tel"
           />
         </div>
