@@ -158,7 +158,12 @@ const Register = () => {
           />
         </div>
 
-   
+        <div className="mb-3">
+          <label>
+            Password
+          </label>
+        </div>
+        
         <button
           type="submit"
           className="auth-submit-button"
