@@ -162,6 +162,12 @@ const Register = () => {
           <label htmlFor="password" className="form-label">
             Password
           </label>
+
+          <input
+            type="password"
+            placeholder="Create a password"
+            required
+          />
         </div>
         
         <button
