@@ -166,6 +166,7 @@ const Register = () => {
           <input
             type="password"
             id="password"
+            name="password"
             className="form-control"
             placeholder="Create a password"
             value={formData.password}
