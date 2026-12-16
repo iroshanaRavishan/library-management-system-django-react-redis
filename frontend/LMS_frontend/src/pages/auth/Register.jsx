@@ -159,7 +159,7 @@ const Register = () => {
         </div>
 
         <div className="mb-3">
-          <label>
+          <label htmlFor="password" className="form-label">
             Password
           </label>
         </div>
