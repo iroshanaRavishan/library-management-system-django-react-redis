@@ -166,6 +166,7 @@ const Register = () => {
           <input
             type="password"
             placeholder="Create a password"
+            value={formData.password}
             onChange={handleChange}
             autoComplete="new-password"
             required
