@@ -166,6 +166,7 @@ const Register = () => {
           <input
             type="password"
             placeholder="Create a password"
+            autoComplete="new-password"
             required
           />
         </div>
