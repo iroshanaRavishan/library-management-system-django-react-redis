@@ -165,6 +165,7 @@ const Register = () => {
 
           <input
             type="password"
+            className="form-control"
             placeholder="Create a password"
             value={formData.password}
             onChange={handleChange}
