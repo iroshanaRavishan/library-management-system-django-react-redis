@@ -181,7 +181,11 @@ const Register = () => {
             Confirm Password
           </label>
 
-          <input type="password" className="form-control"/>
+          <input
+            type="password"
+            className="form-control"
+            required
+          />
         </div>
 
         <button
