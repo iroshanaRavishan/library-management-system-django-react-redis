@@ -184,6 +184,7 @@ const Register = () => {
           <input
             type="password"
             className="form-control"
+            autoComplete="new-password"
             required
           />
         </div>
