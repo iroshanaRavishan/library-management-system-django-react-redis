@@ -180,6 +180,8 @@ const Register = () => {
           <label htmlFor="confirm_password" className="form-label">
             Confirm Password
           </label>
+
+          <input type="password" className="form-control"/>
         </div>
 
         <button
