@@ -175,7 +175,11 @@ const Register = () => {
             required
           />
         </div>
-        
+
+        <div className="mb-4">
+
+        </div>
+
         <button
           type="submit"
           className="auth-submit-button"
