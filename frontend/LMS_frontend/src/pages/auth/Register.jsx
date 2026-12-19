@@ -184,6 +184,7 @@ const Register = () => {
           <input
             type="password"
             className="form-control"
+            onChange={handleChange}
             autoComplete="new-password"
             required
           />
