@@ -184,6 +184,7 @@ const Register = () => {
           <input
             type="password"
             className="form-control"
+            placeholder="Confirm your password"
             value={formData.confirm_password}
             onChange={handleChange}
             autoComplete="new-password"
