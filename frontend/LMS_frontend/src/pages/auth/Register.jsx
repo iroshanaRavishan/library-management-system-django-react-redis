@@ -177,7 +177,9 @@ const Register = () => {
         </div>
 
         <div className="mb-4">
-
+          <label htmlFor="confirm_password" className="form-label">
+            Confirm Password
+          </label>
         </div>
 
         <button
