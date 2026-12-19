@@ -183,6 +183,7 @@ const Register = () => {
 
           <input
             type="password"
+            id="confirm_password"
             name="confirm_password"
             className="form-control"
             placeholder="Confirm your password"
