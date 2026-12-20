@@ -1,10 +1,11 @@
 import { useState } from 'react';
-
+import AuthLayout from '../../layouts/AuthLayout';
 
 const Login = () => {
 
   return (
-    <div>Login</div>
+    <AuthLayout>
+    </AuthLayout>
   );
 };
 
