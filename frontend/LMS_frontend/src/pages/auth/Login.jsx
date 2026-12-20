@@ -4,7 +4,8 @@ import AuthLayout from '../../layouts/AuthLayout';
 const Login = () => {
 
   return (
-    <AuthLayout>
+    <AuthLayout title="Welcome Back">
+    
     </AuthLayout>
   );
 };
