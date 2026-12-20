@@ -10,6 +10,11 @@ const Login = () => {
     >
       <form className="auth-form">
       </form>
+
+      <div className="auth-footer">
+        Don't have an account?{' '}
+      </div>
+
     </AuthLayout>
   );
 };
