@@ -4,8 +4,10 @@ import AuthLayout from '../../layouts/AuthLayout';
 const Login = () => {
 
   return (
-    <AuthLayout title="Welcome Back">
-    
+    <AuthLayout
+      title="Welcome Back"
+      subtitle="Sign in to access your library account."
+    >
     </AuthLayout>
   );
 };
