@@ -9,6 +9,9 @@ const Login = () => {
       subtitle="Sign in to access your library account."
     >
       <form className="auth-form">
+        <div >
+          Email Address
+        </div>
       </form>
 
       <div className="auth-footer">
