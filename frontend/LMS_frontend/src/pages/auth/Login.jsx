@@ -13,6 +13,9 @@ const Login = () => {
 
       <div className="auth-footer">
         Don't have an account?{' '}
+        <Link>
+          Create an account
+        </Link>
       </div>
 
     </AuthLayout>
