@@ -13,7 +13,7 @@ const Login = () => {
 
       <div className="auth-footer">
         Don't have an account?{' '}
-        <Link>
+        <Link to="/register">
           Create an account
         </Link>
       </div>
