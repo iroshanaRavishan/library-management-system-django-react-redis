@@ -10,7 +10,9 @@ const Login = () => {
     >
       <form className="auth-form">
         <div >
-          Email Address
+          <label>
+            Email Address
+          </label>
         </div>
       </form>
 
