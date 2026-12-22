@@ -17,6 +17,7 @@ const Login = () => {
           <input
             type="email"
             name="email"
+            autoComplete="email"
             required
           />
         </div>
