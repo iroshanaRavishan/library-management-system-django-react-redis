@@ -14,7 +14,11 @@ const Login = () => {
             Email Address
           </label>
 
-          <input type="email" name="email" />
+          <input
+            type="email"
+            name="email"
+            required
+          />
         </div>
       </form>
 
