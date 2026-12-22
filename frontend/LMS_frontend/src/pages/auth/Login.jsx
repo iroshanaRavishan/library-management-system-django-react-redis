@@ -17,6 +17,7 @@ const Login = () => {
           <input
             type="email"
             name="email"
+            className="form-control"
             placeholder="Enter your email"
             autoComplete="email"
             required
