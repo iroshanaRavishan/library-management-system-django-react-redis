@@ -13,6 +13,8 @@ const Login = () => {
           <label htmlFor="email" className="form-label">
             Email Address
           </label>
+
+          <input type="email" name="email" />
         </div>
       </form>
 
