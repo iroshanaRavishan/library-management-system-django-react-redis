@@ -16,6 +16,7 @@ const Login = () => {
 
           <input
             type="email"
+            id="email"
             name="email"
             className="form-control"
             placeholder="Enter your email"
