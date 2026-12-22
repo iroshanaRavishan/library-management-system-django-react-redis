@@ -24,6 +24,12 @@ const Login = () => {
             required
           />
         </div>
+
+        <div >
+          <label htmlFor="password">
+            Password
+          </label>
+        </div>
       </form>
 
       <div className="auth-footer">
