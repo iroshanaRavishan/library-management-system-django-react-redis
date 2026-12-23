@@ -29,6 +29,8 @@ const Login = () => {
           <label htmlFor="password" className="form-label">
             Password
           </label>
+
+          <input type="password" id="password" />
         </div>
       </form>
 
