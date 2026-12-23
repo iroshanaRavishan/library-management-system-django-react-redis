@@ -40,6 +40,11 @@ const Login = () => {
             required
           />
         </div>
+
+        <button>
+          loading
+        </button>
+
       </form>
 
       <div className="auth-footer">
