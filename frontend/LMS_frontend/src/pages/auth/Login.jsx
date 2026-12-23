@@ -25,8 +25,8 @@ const Login = () => {
           />
         </div>
 
-        <div >
-          <label htmlFor="password">
+        <div className="mb-4">
+          <label htmlFor="password" className="form-label">
             Password
           </label>
         </div>
