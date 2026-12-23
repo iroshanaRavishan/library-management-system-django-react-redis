@@ -41,7 +41,9 @@ const Login = () => {
           />
         </div>
 
-        <button>
+        <button
+          type="submit"
+        >
           loading
         </button>
 
