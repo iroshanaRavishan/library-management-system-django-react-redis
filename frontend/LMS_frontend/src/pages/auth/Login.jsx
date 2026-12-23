@@ -34,6 +34,7 @@ const Login = () => {
             type="password"
             id="password"
             name="password"
+            placeholder="Enter your password"
             autoComplete="current-password"
             required
           />
