@@ -43,6 +43,7 @@ const Login = () => {
 
         <button
           type="submit"
+          className="auth-submit-button"
         >
           loading
         </button>
