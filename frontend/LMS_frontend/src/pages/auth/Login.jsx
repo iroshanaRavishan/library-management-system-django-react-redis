@@ -30,7 +30,11 @@ const Login = () => {
             Password
           </label>
 
-          <input type="password" id="password" />
+          <input
+            type="password"
+            id="password"
+            name="password"
+          />
         </div>
       </form>
 
