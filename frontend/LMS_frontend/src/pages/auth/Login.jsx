@@ -9,6 +9,8 @@ const Login = () => {
 
   const { login } = useAuth();
 
+  const [formData, setFormData] = useState({});
+
   return (
     <AuthLayout
       title="Welcome Back"
