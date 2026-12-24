@@ -7,6 +7,8 @@ const Login = () => {
   const navigate = useNavigate();
   const location = useLocation();
 
+  const { login } = useAuth();
+
   return (
     <AuthLayout
       title="Welcome Back"
