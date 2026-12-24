@@ -9,7 +9,9 @@ const Login = () => {
 
   const { login } = useAuth();
 
-  const [formData, setFormData] = useState({});
+  const [formData, setFormData] = useState({
+    email: '',
+  });
 
   return (
     <AuthLayout
