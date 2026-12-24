@@ -5,6 +5,7 @@ import AuthLayout from '../../layouts/AuthLayout';
 
 const Login = () => {
   const navigate = useNavigate();
+  const location = useLocation();
 
   return (
     <AuthLayout
