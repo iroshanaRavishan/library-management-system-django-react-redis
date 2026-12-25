@@ -19,6 +19,9 @@ const Login = () => {
 
   const successMessage = location.state?.message;
 
+  const handleChange = () => {
+  };
+
 
   return (
     <AuthLayout
