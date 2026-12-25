@@ -19,7 +19,8 @@ const Login = () => {
 
   const successMessage = location.state?.message;
 
-  const handleChange = () => {
+  const handleChange = (event) => {
+    const { name, value } = event.target;
   };
 
 
