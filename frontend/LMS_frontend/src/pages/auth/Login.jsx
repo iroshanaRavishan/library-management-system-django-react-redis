@@ -14,6 +14,9 @@ const Login = () => {
     password: '',
   });
 
+  const [error, setError] = useState('');
+  
+
   return (
     <AuthLayout
       title="Welcome Back"
