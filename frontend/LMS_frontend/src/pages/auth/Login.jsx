@@ -22,7 +22,10 @@ const Login = () => {
   const handleChange = (event) => {
     const { name, value } = event.target;
 
-    setFormData((previous) => ({}));
+    setFormData((previous) => ({
+      ...previous,
+      [name]: value,
+    }));
 
     setError('');
   };
