@@ -49,6 +49,7 @@ const Login = () => {
             className="form-control"
             placeholder="Enter your email"
             value={formData.email}
+            onChange={handleChange}
             autoComplete="email"
             required
           />
