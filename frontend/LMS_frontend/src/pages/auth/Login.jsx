@@ -30,6 +30,8 @@ const Login = () => {
     setError('');
   };
 
+  const handleSubmit = async () => {
+  };
 
   return (
     <AuthLayout
