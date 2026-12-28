@@ -67,7 +67,6 @@ const Login = () => {
             className="form-control"
             placeholder="Enter your password"
             value={formData.password}
-            onChange={handleChange}
             autoComplete="current-password"
             required
           />
@@ -76,6 +75,7 @@ const Login = () => {
         <button
           type="submit"
           className="auth-submit-button"
+          disabled={loading}
         >
           loading
         </button>
