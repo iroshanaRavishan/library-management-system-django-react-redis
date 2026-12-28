@@ -67,6 +67,7 @@ const Login = () => {
             className="form-control"
             placeholder="Enter your password"
             value={formData.password}
+            onChange={handleChange}
             autoComplete="current-password"
             required
           />
