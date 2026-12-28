@@ -30,7 +30,7 @@ const Login = () => {
     setError('');
   };
 
-  const handleSubmit = async () => {
+  const handleSubmit = async (event) => {
   };
 
   return (
