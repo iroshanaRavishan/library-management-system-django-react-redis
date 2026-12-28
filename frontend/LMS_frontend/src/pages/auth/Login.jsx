@@ -77,7 +77,7 @@ const Login = () => {
           className="auth-submit-button"
           disabled={loading}
         >
-          loading
+          {loading ? 'Signing in...' : 'Sign In'}
         </button>
 
       </form>
