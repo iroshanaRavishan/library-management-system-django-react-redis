@@ -42,6 +42,7 @@ const Login = () => {
 
     try {
       setLoading(true);
+      await login(formData);
     } catch (err) {
       setError('Unable to log in. Please check your credentials');
     }
