@@ -35,6 +35,9 @@ const Login = () => {
 
     setError('');
 
+    if (!formData.password) {
+      return;
+    }
   };
 
   return (
