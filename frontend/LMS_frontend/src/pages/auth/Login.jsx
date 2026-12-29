@@ -39,6 +39,12 @@ const Login = () => {
       setError('Please enter your email and password.');
       return;
     }
+
+    try {
+      setLoading(true);
+    } catch (err) {
+      setError('Unable to log in. Please check your credentials');
+    }
   };
 
   return (
