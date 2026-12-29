@@ -43,6 +43,7 @@ const Login = () => {
     try {
       setLoading(true);
       await login(formData);
+      navigate('/dashboard', { replace: true });
     } catch (err) {
       setError('Unable to log in. Please check your credentials');
     }
