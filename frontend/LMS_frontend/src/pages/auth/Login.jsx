@@ -51,6 +51,9 @@ const Login = () => {
       const responseData = err.response?.data;
 
       const errorMessage = 'Unable to log in. Please check your credentials.';
+
+      setError(errorMessage);
+
     } finally {
       setLoading(false);
     }
