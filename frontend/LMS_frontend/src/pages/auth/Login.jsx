@@ -50,7 +50,9 @@ const Login = () => {
     } catch (err) {
       const responseData = err.response?.data;
 
-      const errorMessage = 'Unable to log in. Please check your credentials.';
+      const errorMessage =
+        responseData?.detail ||
+        'Unable to log in. Please check your credentials.';
 
       setError(errorMessage);
 
