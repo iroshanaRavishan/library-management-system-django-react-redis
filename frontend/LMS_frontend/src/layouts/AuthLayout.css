@@ -1,0 +1,145 @@
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  background: #ffffff;
+}
+
+.auth-brand-panel {
+  width: 45%;
+  background: #172554;
+  color: #ffffff;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.auth-brand-content {
+  max-width: 440px;
+  margin: auto;
+}
+
+.auth-logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  background: #3b82f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 35px;
+}
+
+.auth-brand-content h1 {
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.auth-brand-content p {
+  color: #cbd5e1;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.auth-brand-footer {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.auth-form-panel {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 25px;
+}
+
+.auth-form-wrapper {
+  width: 100%;
+  max-width: 430px;
+}
+
+.auth-heading {
+  margin-bottom: 32px;
+}
+
+.auth-heading h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #172554;
+  margin-bottom: 10px;
+}
+
+.auth-heading p {
+  color: #64748b;
+}
+
+.auth-form .form-label {
+  font-weight: 600;
+  color: #334155;
+}
+
+.auth-form .form-control {
+  min-height: 46px;
+  border-radius: 8px;
+}
+
+.auth-form .form-control:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+.auth-submit-button {
+  width: 100%;
+  min-height: 48px;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.auth-submit-button:hover {
+  background: #1d4ed8;
+}
+
+.auth-submit-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.auth-footer {
+  margin-top: 25px;
+  text-align: center;
+  color: #64748b;
+}
+
+.auth-footer a {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.auth-error {
+  color: #b91c1c;
+  background: #fee2e2;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .auth-brand-panel {
+    display: none;
+  }
+
+  .auth-form-panel {
+    min-height: 100vh;
+    padding: 30px 20px;
+  }
+}
