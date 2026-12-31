@@ -53,6 +53,7 @@ const Login = () => {
       const errorMessage =
         responseData?.detail ||
         responseData?.non_field_errors?.[0] ||
+        responseData?.email?.[0] ||
         'Unable to log in. Please check your credentials.';
 
       setError(errorMessage);
