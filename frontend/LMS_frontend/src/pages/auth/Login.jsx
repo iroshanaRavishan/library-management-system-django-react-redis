@@ -71,7 +71,7 @@ const Login = () => {
       {successMessage && (
         <div></div>
       )}
-      <form className="auth-form">
+      <form className="auth-form" onSubmit={handleSubmit}>
         <div className="mb-4">
           <label htmlFor="email" className="form-label">
             Email Address
