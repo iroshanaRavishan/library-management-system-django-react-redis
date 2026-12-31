@@ -75,7 +75,7 @@ const Login = () => {
       )}
 
       {error && (
-        <div>
+        <div className="auth-error">
           {error}
         </div>
       )}
