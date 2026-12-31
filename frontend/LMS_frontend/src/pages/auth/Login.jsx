@@ -69,7 +69,8 @@ const Login = () => {
       subtitle="Sign in to access your library account."
     >
       {successMessage && (
-        <div></div>
+        <div className="alert alert-success">
+        </div>
       )}
       <form className="auth-form" onSubmit={handleSubmit}>
         <div className="mb-4">
