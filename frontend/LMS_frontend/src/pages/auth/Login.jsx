@@ -70,6 +70,7 @@ const Login = () => {
     >
       {successMessage && (
         <div className="alert alert-success">
+          {successMessage}
         </div>
       )}
       <form className="auth-form" onSubmit={handleSubmit}>
