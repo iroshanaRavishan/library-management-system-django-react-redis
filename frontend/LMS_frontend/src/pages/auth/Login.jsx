@@ -68,6 +68,9 @@ const Login = () => {
       title="Welcome Back"
       subtitle="Sign in to access your library account."
     >
+      {successMessage && (
+        <div></div>
+      )}
       <form className="auth-form">
         <div className="mb-4">
           <label htmlFor="email" className="form-label">
