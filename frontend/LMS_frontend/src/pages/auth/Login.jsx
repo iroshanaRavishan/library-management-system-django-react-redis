@@ -76,6 +76,7 @@ const Login = () => {
 
       {error && (
         <div>
+          {error}
         </div>
       )}
 
